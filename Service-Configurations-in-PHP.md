@@ -27,7 +27,7 @@ $config = FieldLevelEncryptionConfigBuilder::aFieldLevelEncryptionConfig()
     ->withIvFieldName('iv')
     ->withOaepPaddingDigestAlgorithmFieldName('oaepHashingAlgorithm')
     ->withEncryptionCertificateFingerprintFieldName('publicKeyFingerprint')
-    ->withFieldValueEncoding(FieldValueEncoding.HEX)
+    ->withFieldValueEncoding(FieldValueEncoding::HEX)
     ->build();
 ```
 
@@ -47,7 +47,7 @@ $config = FieldLevelEncryptionConfigBuilder::aFieldLevelEncryptionConfig()
     ->withIvFieldName('iv')
     ->withOaepPaddingDigestAlgorithmFieldName('oaepHashingAlgorithm')
     ->withEncryptionCertificateFingerprintFieldName('publicKeyFingerprint')
-    ->withFieldValueEncoding(FieldValueEncoding.HEX)
+    ->withFieldValueEncoding(FieldValueEncoding::HEX)
     ->build();
 ```
 
@@ -64,7 +64,7 @@ $config = FieldLevelEncryptionConfigBuilder::aFieldLevelEncryptionConfig()
     ->withEncryptedValueFieldName('primaryAccountNumber')
     ->withEncryptedKeyFieldName('wrappedKey')
     ->withIvFieldName('iv')
-    ->withFieldValueEncoding(FieldValueEncoding.BASE64)
+    ->withFieldValueEncoding(FieldValueEncoding::BASE64)
     ->build();
 ```
 
@@ -82,7 +82,7 @@ $config = FieldLevelEncryptionConfigBuilder::aFieldLevelEncryptionConfig()
     ->withIvFieldName('iv')
     ->withOaepPaddingDigestAlgorithmFieldName('oaepHashingAlgorithm')
     ->withEncryptionCertificateFingerprintFieldName('publicKeyFingerprint')
-    ->withFieldValueEncoding(FieldValueEncoding.HEX)
+    ->withFieldValueEncoding(FieldValueEncoding::HEX)
     ->build();
 ```
 
@@ -100,7 +100,7 @@ $config = FieldLevelEncryptionConfigBuilder::aFieldLevelEncryptionConfig()
     ->withIvFieldName('iv')
     ->withOaepPaddingDigestAlgorithmFieldName('oaepHashingAlgorithm')
     ->withEncryptionCertificateFingerprintFieldName('publicKeyFingerprint')
-    ->withFieldValueEncoding(FieldValueEncoding.HEX)
+    ->withFieldValueEncoding(FieldValueEncoding::HEX)
     ->build();
 ```
 
@@ -115,7 +115,7 @@ $config = FieldLevelEncryptionConfigBuilder::aFieldLevelEncryptionConfig()
     ->withEncryptedKeyFieldName('encryptedKey')
     ->withIvFieldName('iv')
     ->withOaepPaddingDigestAlgorithmFieldName('oaepHashingAlgorithm')
-    ->withFieldValueEncoding(FieldValueEncoding.BASE64)
+    ->withFieldValueEncoding(FieldValueEncoding::BASE64)
     ->build();
 ```
 
@@ -130,7 +130,7 @@ $config = FieldLevelEncryptionConfigBuilder::aFieldLevelEncryptionConfig()
     ->withEncryptedKeyFieldName('encryptedKey')
     ->withIvFieldName('iv')
     ->withOaepPaddingDigestAlgorithmFieldName('oaepHashingAlgorithm')
-    ->withFieldValueEncoding(FieldValueEncoding.BASE64)
+    ->withFieldValueEncoding(FieldValueEncoding::BASE64)
     ->build();
 ```
 
@@ -148,6 +148,6 @@ $config = FieldLevelEncryptionConfigBuilder::aFieldLevelEncryptionConfig()
     ->withIvHeaderName('x-iv')
     ->withOaepPaddingDigestAlgorithmHeaderName('x-oaep-hashing-algorithm')
     ->withEncryptionKeyFingerprintHeaderName('x-public-key-fingerprint')
-    ->withFieldValueEncoding(FieldValueEncoding.BASE64)
+    ->withFieldValueEncoding(FieldValueEncoding::BASE64)
     ->build();
 ```
