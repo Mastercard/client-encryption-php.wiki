@@ -11,7 +11,7 @@
     - [Mastercard Directory Services](#mastercard-directory-services)
 
 ## Overview <a name="overview"></a>
-Service configurations for the [PHP client encryption](https://github.com/Mastercard/client-encryption-php) library.
+Predefined service configurations for the [PHP client encryption](https://github.com/Mastercard/client-encryption-php) library.
 
 ## Configurations <a name="configurations"></a>
 
