@@ -6,7 +6,7 @@
     - [Installment APIs for Financial and Non-Financial Institutions](#installment-apis-for-financial-and-non-financial-institutions)
     - [Payment Account Management](#payment-account-management)
     - [Payment Account Reference Inquiry](#payment-account-reference-inquiry)
-    - [Mastercard Pay-As-You-Go](#mastercard-pay-as-you-go)
+    - [Mastercard Pay on Demand](#mastercard-pay-on-demand)
     - [Mastercard QR for Merchant Aggregators](#mastercard-qr-for-merchant-aggregators)
     - [Mastercard Directory Services](#mastercard-directory-services)
 
@@ -87,7 +87,7 @@ $config = FieldLevelEncryptionConfigBuilder::aFieldLevelEncryptionConfig()
     ->build();
 ```
 
-### [Payment Account Reference Inquiry](https://developer.mastercard.com/documentation/payment-account-reference) <a name="payment-account-reference-inquiry"></a>
+### [Payment Account Reference Inquiry](https://developer.mastercard.com/product/payment-account-reference-inquiry/) <a name="payment-account-reference-inquiry"></a>
 
 ```php
 $config = FieldLevelEncryptionConfigBuilder::aFieldLevelEncryptionConfig()
@@ -105,7 +105,7 @@ $config = FieldLevelEncryptionConfigBuilder::aFieldLevelEncryptionConfig()
     ->build();
 ```
 
-### [Mastercard Pay-As-You-Go](https://developer.mastercard.com/documentation/mpqr-paygo) <a name="mastercard-pay-as-you-go"></a>
+### [Mastercard Pay on Demand](https://developer.mastercard.com/product/mastercard-pay-on-demand) <a name="mastercard-pay-on-demand"></a>
 
 ```php
 $config = FieldLevelEncryptionConfigBuilder::aFieldLevelEncryptionConfig()
