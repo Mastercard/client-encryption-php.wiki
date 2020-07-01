@@ -9,6 +9,8 @@
     - [Mastercard Pay on Demand](#mastercard-pay-on-demand)
     - [Mastercard QR for Merchant Aggregators](#mastercard-qr-for-merchant-aggregators)
     - [Mastercard Directory Services](#mastercard-directory-services)
+    - [Buyer Payment Agent](#buyer-payment-agent)
+    - [Supplier Payment Agent](#supplier-payment-agent)
 
 ## Overview <a name="overview"></a>
 Predefined service configurations for the [PHP client encryption](https://github.com/Mastercard/client-encryption-php) library.
@@ -152,3 +154,38 @@ $config = FieldLevelEncryptionConfigBuilder::aFieldLevelEncryptionConfig()
     ->withFieldValueEncoding(FieldValueEncoding::BASE64)
     ->build();
 ```
+
+### [Buyer Payment Agent](https://developer.mastercard.com/product/b2b-payments-service) <a name="buyer-payment-agent"></a>
+
+```php
+$config = FieldLevelEncryptionConfigBuilder::aFieldLevelEncryptionConfig()
+    ->withEncryptionCertificate($encryptionCertificate) 
+    ->withDecryptionKey($decryptionKey) 
+    ->withEncryptionPath("$.card", "$.encryptedCard") 
+    ->withDecryptionPath("$.encryptedCard", "$.card") 
+    ->withOaepPaddingDigestAlgorithm("SHA-256") 
+    ->withEncryptedValueFieldName("encryptedValue") 
+    ->withEncryptedKeyFieldName("encryptedKey")
+    ->withIvFieldName("iv") 
+    ->withOaepPaddingDigestAlgorithmFieldName("oaepPaddingDigestAlgorithm")
+    ->withEncryptionKeyFingerprintFieldName("publicKeyFingerprint")
+    ->withFieldValueEncoding(FieldValueEncoding::BASE64) 
+    ->build();
+```
+
+### [Supplier Payment Agent](https://developer.mastercard.com/product/b2b-payments-service) <a name="supplier-payment-agent"></a>
+
+```php
+$config = FieldLevelEncryptionConfigBuilder::aFieldLevelEncryptionConfig()
+    ->withDecryptionKey($decryptionKey)
+    ->withDecryptionPath("$.encryptedCard", "$.card")
+    ->withOaepPaddingDigestAlgorithm("SHA-256")
+    ->withEncryptedValueFieldName("encryptedValue")
+    ->withEncryptedKeyFieldName("encryptedKey")
+    ->withIvFieldName("iv")
+    ->withOaepPaddingDigestAlgorithmFieldName("oaepPaddingDigestAlgorithm")
+    ->withEncryptionKeyFingerprintFieldName("publicKeyFingerprint")
+    ->withFieldValueEncoding(FieldValueEncoding::BASE64)
+    ->build();
+```
+
